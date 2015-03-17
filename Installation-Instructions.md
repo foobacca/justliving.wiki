@@ -9,7 +9,7 @@ If using a new ubuntu install, see [[Ubuntu Installation]]
 
 ## Method
 
-* [Clone the code](https://github.com/foobacca/justliving) (see [these instructions](https://help.github.com/articles/fork-a-repo/)  for using git
+* [Clone the code](https://github.com/foobacca/justliving) (see [these instructions](https://help.github.com/articles/fork-a-repo/)  for using git)
 * copy `config.php.sample` to `config.php` and edit as appropriate
 * move `funcs.php` to somewhere on the server outside of the public html path, and change the path in the `config.php` file to point to it.
 * set up the database tables
